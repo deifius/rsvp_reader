@@ -1,0 +1,393 @@
+:root {
+  color-scheme: dark;
+}
+
+.shell {
+  min-height: 100vh;
+  background: #0b0c0f;
+  color: #e7e9ee;
+  display: flex;
+  flex-direction: column;
+}
+
+.topHeader {
+  padding: 20px 22px 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.brand {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+.sub {
+  margin-top: 6px;
+  opacity: 0.8;
+}
+
+.footer {
+  margin-top: auto;
+  padding: 16px 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  opacity: 0.9;
+}
+
+.kbd {
+  font-size: 13px;
+}
+
+.kbdKey {
+  display: inline-block;
+  padding: 2px 6px;
+  margin: 0 2px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.importPanel {
+  padding: 22px;
+}
+
+.importRow {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.panelTitle {
+  margin: 0;
+}
+
+.panelHint {
+  margin: 0;
+  opacity: 0.85;
+  max-width: 900px;
+}
+
+.importGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 160px;
+}
+
+.cardTitle {
+  font-weight: 650;
+  opacity: 0.95;
+}
+
+.pasteBox {
+  width: 100%;
+  min-height: 110px;
+  resize: vertical;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: inherit;
+  padding: 10px;
+}
+
+.textInput {
+  width: 100%;
+  background: rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  color: inherit;
+  padding: 10px;
+}
+
+.status {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.06);
+  color: inherit;
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.btn.primary {
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.readerShell {
+  min-height: 100vh;
+  background: #000;
+  color: #e7e9ee;
+  display: flex;
+  flex-direction: column;
+}
+
+.controls {
+  display: flex;
+  gap: 16px;
+  padding: 12px 14px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(10px);
+  align-items: stretch;
+  flex-wrap: wrap;
+}
+
+.controlsLeft {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 320px;
+  flex: 1;
+}
+
+.controlsRight {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 320px;
+  flex: 1;
+}
+
+.docLabel {
+  font-weight: 700;
+  opacity: 0.92;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.btnRow {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sliderRow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.sliderRow input[type="range"] {
+  width: 100%;
+}
+
+.sliderLabel {
+  width: 120px;
+  font-size: 13px;
+  opacity: 0.92;
+}
+
+.toggleRow {
+  font-size: 13px;
+  opacity: 0.95;
+}
+
+.check input {
+  margin-right: 8px;
+}
+
+.scrubRow {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.scrubMeta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.reader {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  position: relative;
+}
+
+.wordStage {
+  padding: 40px 16px;
+}
+
+.wordRow {
+  display: inline-flex;
+  align-items: baseline;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: clamp(38px, 6vw, 82px);
+  line-height: 1.1;
+}
+
+.wordLeft {
+  display: inline-block;
+  text-align: right;
+  opacity: 0.9;
+}
+
+.wordOrp {
+  display: inline-block;
+  color: #ff3b3b;
+  text-shadow: 0 0 14px rgba(255, 59, 59, 0.45);
+}
+
+.wordOrp.important {
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.35), 0 0 20px rgba(255, 59, 59, 0.5);
+}
+
+.wordRight {
+  display: inline-block;
+  opacity: 0.9;
+}
+
+.hintBar {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  right: 16px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  opacity: 0.75;
+}
+
+.hintRight {
+  text-align: right;
+}
+
+.bottomBar {
+  padding: 10px 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(10px);
+  align-items: center;
+}
+
+.kw {
+  opacity: 0.8;
+  font-size: 12px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Overlay */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.86);
+  z-index: 50;
+  display: flex;
+  flex-direction: column;
+}
+
+.overlayBar {
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.overlayTitle {
+  font-weight: 800;
+}
+
+.overlayControls {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.overlaySearch {
+  width: min(700px, 70vw);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 10px;
+  color: inherit;
+  padding: 10px;
+}
+
+.overlayMeta {
+  padding: 10px 14px;
+  font-size: 12px;
+  opacity: 0.82;
+}
+
+.overlayBody {
+  flex: 1;
+  overflow: auto;
+  padding: 10px 14px 18px;
+}
+
+.overlayText {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 14px;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.tok {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 2px 2px;
+}
+
+.tok:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.tok.current {
+  background: rgba(255, 59, 59, 0.2);
+  outline: 1px solid rgba(255, 59, 59, 0.35);
+}
+
+.tok.match {
+  background: rgba(255, 255, 255, 0.08);
+  outline: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.tok.break {
+  opacity: 0.7;
+}
+
+.overlayHiddenText {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+}
