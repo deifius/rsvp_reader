@@ -239,34 +239,38 @@
   padding: 40px 16px;
 }
 
-.wordRow {
-  display: inline-flex;
+.wordRow{
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  width: 100vw;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; /* center column stays centered */
   align-items: baseline;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-  font-size: clamp(38px, 6vw, 82px);
-  line-height: 1.1;
 }
 
-.wordLeft {
-  display: inline-block;
-  text-align: right;
-  opacity: 0.9;
+.wordLeft{
+  justify-self: end;
+  color: rgba(255,255,255,0.85);
+  padding-right: 0.12em;
 }
 
-.wordOrp {
-  display: inline-block;
-  color: #ff3b3b;
-  text-shadow: 0 0 14px rgba(255, 59, 59, 0.45);
+.wordOrp{
+  justify-self: center;
+  color: #ff2a2a;
 }
 
+.wordRight{
+  justify-self: start;
+  color: rgba(255,255,255,0.85);
+  padding-left: 0.12em;
+}
 .wordOrp.important {
   text-shadow: 0 0 18px rgba(255, 255, 255, 0.35), 0 0 20px rgba(255, 59, 59, 0.5);
 }
 
-.wordRight {
-  display: inline-block;
-  opacity: 0.9;
-}
 
 .hintBar {
   position: absolute;

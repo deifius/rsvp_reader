@@ -1,43 +1,73 @@
-# RSVP Reader (Spritz-like)
+# RSVP Reader (ORP-locked)
 
-A small, shareable RSVP (Rapid Serial Visual Presentation) reader:
+A little black stage. One word at a time.  
+The red letter never budges. Your eyes don’t have to, either.
 
-- Renders **one token at a time** on a black stage
-- Highlights the **ORP** (optimal recognition point) letter in red
-- **Play/pause**, **WPM** control, **scrub** timeline
-- **Overview/hover mode**: full text view, click-to-jump, type-to-search
-- Optional **importance** highlighting + a **swing** knob (linger slightly on “important” words)
-- Import via:
-  - Paste text
-  - Upload `.txt`
-  - Wikipedia extract (CORS-friendly)
-  - Project Gutenberg plaintext (may be blocked by CORS; upload works as fallback)
+This is an RSVP (Rapid Serial Visual Presentation) reader inspired by Spritz-style “ORP” highlighting: the word’s optimal recognition point is colored red and kept fixed on screen while the rest of the word arranges itself around it.
 
-## Quick start
+It’s fast. It’s adjustable. It’s oddly soothing.  
+And like any good tool, it behaves better when you do.
 
-```bash
+---
+
+## What it does
+
+- Renders text one token at a time on a black screen
+- Locks the **red ORP letter** to the same spot (dead center)
+- Lets you **play/pause**, change **WPM**, and **scrub** through the text
+- Offers an **Overview** mode to peek, search, and jump around
+- Optional “importance” highlighting + a “swing” knob to linger on key words
+
+---
+
+## Controls
+
+- **Play / Pause**
+- **WPM slider** (speed)
+- **Swing** (adds emphasis timing on “important” words)
+- **Progress scrubber** (jump anywhere)
+- **Overview** (shows text, lets you click-to-jump, type-to-search)
+
+Keyboard shortcuts are discoverable in the UI hints. (They are there. Like a good knife: you notice it when you need it.)
+
+---
+
+## Importing text
+
+- Paste text
+- Upload a `.txt` file
+- Fetch from Wikipedia / Gutenberg (where the browser and CORS gods permit)
+
+If a fetch fails, uploading the text is the reliable route. The universe respects the prepared.
+
+---
+
+## Run locally
+
+### Requirements
+- Node.js **20.19+** or **22.12+**
+
+### Dev
 npm install
 npm run dev
-```
+Build
 
-Then open the printed local URL.
+npm run build
+npm run preview
 
-## Keyboard shortcuts
+The ORP letter is rendered as its own element and laid out with a three-column grid:
+[left part] [ORP] [right part]
+The middle column stays centered. The word obeys.
 
-- `Space` play/pause
-- `← / →` back/forward a word
-- `Shift + ← / →` back/forward a sentence-ish boundary
-- `↑ / ↓` WPM +/-
-- `O` overview + search
-- Hold `Alt` to “peek” overview (release to close)
-- `Esc` closes overview
-- In overview: `Enter` jumps to first match; `F3` cycles matches (Shift+F3 backwards)
+Roadmap (small, sharp steps)
+Phrase mode (2–3 word chunks)
 
-## Notes
+Better sentence-aware timing
 
-- Tokenization is intentionally simple for v1; PRs welcome.
-- Importance highlighting is a lightweight frequency/proper-noun heuristic (not an LLM).
+Bookmarks + shareable links (position + settings)
 
-## License
+More robust tokenization for punctuation and quotes
 
-MIT
+License
+MIT. Do what you like. Don’t be a jerk.
+
